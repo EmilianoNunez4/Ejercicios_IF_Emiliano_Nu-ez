@@ -116,8 +116,6 @@ elif numero == 9:
 elif numero == 10:
     print(1)
 
-# 12. nota = random.randint(1, 10)
-
 nota = 8
 
 if nota >= 6:
